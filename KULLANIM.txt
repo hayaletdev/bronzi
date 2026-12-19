@@ -1,0 +1,25 @@
+﻿BRONZI Hardware Inspector 0.1.0  |  Dükkân bilgisayarı
+
+1. ZIP dosyasını masaüstüne kopyalayın. Sağ tıklayıp Tümünü Ayıkla'yı seçin.
+2. Çıkan klasörde BronziHardwareInspector.exe dosyasına çift tıklayın.
+   Normal kullanıcı olarak açın. Solaros açık kalsın. Kablolara dokunmayın.
+3. Sağ üstte PASİF ENVANTER yazdığını kontrol edin. SİMÜLASYON MODU
+   yazıyorsa Simülasyondan Çık'a basın.
+4. SİSTEMİ ANALİZ ET düğmesine bir kez basın. Rapor hazır yazısını bekleyin.
+   Eksik veya belirsiz sonuçlarda da raporu gönderin.
+5. Rapor Klasörünü Aç'a basın. Yalnızca BronziDiagnostics.zip dosyasını
+   geliştirme bilgisayarına geri götürün. Solaros dosyalarını göndermeyin.
+6. Çıkış'a basın. Program kendi kendine veri göndermez.
+
+Raporlar genellikle programın yanındaki Reports içinde tarihli bir klasöre
+yazılır. Yazılamazsa kişisel uygulama klasörü veya geçici klasör kullanılır.
+Rapor Klasörünü Aç sizi doğrudan doğru yere götürür.
+Rapor Oluştur son analizin yeni bir kopyasını kaydeder.
+
+Bu araç cihazları çalıştırmaz. Kabin kartları kayıtlı bilgilerdir.
+Windows'un aygıtı görmesi, PLC ile iletişim kurulduğunu göstermez.
+
+Windows için .NET Framework 4.5 veya daha yeni bir 4.x sürümü gerekir.
+Açılmazsa kurulum veya sürücü değişikliği yapmayın. Hata mesajını ve
+Windows sürümünü not edin (Windows tuşu + R, winver yazın, Enter'a basın).
+İmza uyarısı çıkarsa kaynağı doğrulamadan devam etmeyin.
